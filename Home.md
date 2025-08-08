@@ -2,7 +2,7 @@
 
 Gartic Cellulart is a Chromium/Gecko extension adding extra functionalities to Gartic Phone.
 
-To read about the tools a.k.a. functionalities a.k.a. modules, see [Modules](./Modules.md).
+To read about the tools a.k.a. functionalities a.k.a. modules, see [Modules](./Modules).
 
 To get the full experience of this wiki (complete with module icons and example HTML), grab a local copy of this wiki (`git clone https://github.com/Kuixz/gartic-cellulart.wiki.git`) and inspect the Markdown files with a more powerful MD editor.
 

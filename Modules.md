@@ -1,4 +1,4 @@
-Modules are listed from top to bottom. [Geom](#geom) and [Red](./Red.md) are hidden by default - see [Red](./Red.md) for more information.
+Modules are listed from top to bottom. [Geom](#geom) and [Red](./Red) are hidden by default - see [Red](./Red) for more information.
 
 # Timer
 
@@ -28,7 +28,7 @@ The Koss module automatically grabs the canvas you have to memorize in Knock-Off
 Press the Koss icon in the menu to enable or disable Koss.
 
 **On** <br>
-When Koss is activated, it will automatically add a [window-in-window](./Foundation.md) to the screen. The grabbed canvas will appear here.
+When Koss is activated, it will automatically add a [window-in-window](./Foundation) to the screen. The grabbed canvas will appear here.
 
 **RED** <br>
 When Koss is RED, the window-in-window will be removed. Instead, Koss will automatically add a low-opacity version of the drawing you're supposed to replicated directly under the canvas.
@@ -49,7 +49,7 @@ The Refdrop module adds floating reference images to the screen. Helpful if you 
 Press the Refdrop icon in the menu to enable or disable Refdrop.
 
 **On** <br>
-When Refdrop is activated, it adds a drop zone to the bottom right. Files can be dragged and dropped into this zone to be added into a new [window-in-window](../Foundation/Inwindow.md). Clicking on this zone allows you to select a file using the native file browser for your OS.
+When Refdrop is activated, it adds a drop zone to the bottom right. Files can be dragged and dropped into this zone to be added into a new [window-in-window](../Foundation/Inwindow). Clicking on this zone allows you to select a file using the native file browser for your OS.
 
 <img style="width: 50px" src=".assets/ref-ul.png">
 <br>
@@ -89,7 +89,7 @@ Press the Spotlight icon in the menu to enable or disable Spotlight.
 **On** <br>
 Spotlight searches for any of your drawings or prompts and saves them (alongside the drawing or prompt that prompted yours) to a GIF.
 
-At the end of the round, Spotlight adds a [window-in-window](./Foundation.md) to the screen containing its own icon. Pressing the icon will download your GIF.
+At the end of the round, Spotlight adds a [window-in-window](./Foundation) to the screen containing its own icon. Pressing the icon will download your GIF.
 
 Each frame of your GIF will look something like this:
 
@@ -151,7 +151,7 @@ The Scry module shows you who isn't done drawing (or writing) yet.
 Press the Scry icon in the menu to enable or disable Scry. 
 
 **On** <br>
-Scry adds a (very thin) [window-in-window](./Foundation.md) to the screen that show all the players' avatars when the round begins.
+Scry adds a (very thin) [window-in-window](./Foundation) to the screen that show all the players' avatars when the round begins.
 
 This bar can be scrolled horizontally, and hovering over an avatar shows you the username of the user.
 
