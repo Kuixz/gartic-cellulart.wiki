@@ -9,7 +9,7 @@ The Koss module automatically grabs the canvas you have to memorize in Knock-Off
 ## Usage
 Press the Koss icon in the menu to enable or disable Koss.
 
-When Koss is activated, it will automatically add a window-in-window to the screen that can be moved (by dragging the purple bit) and resized (by the bottom right corner). The screnshot will appear here.
+When Koss is activated, it will automatically add a [window-in-window](../Foundation/Inwindow.md) to the screen. The grabbed canvas will appear here.
 
 When Koss is RED, the window-in-window will be removed. Instead, Koss will automatically add a low-opacity version of the drawing you're supposed to replicated directly under the canvas.
 
