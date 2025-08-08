@@ -2,9 +2,9 @@
 
 Gartic Cellulart is a Chromium/Gecko extension adding extra functionalities to Gartic Phone.
 
-[Installation](./Installation.md)
-
 To read about the tools a.k.a. functionalities a.k.a. modules, see [Modules](./Modules.md).
+
+To get the full experience of this wiki (complete with module icons and example HTML), grab a local copy of this wiki (`git clone https://github.com/Kuixz/gartic-cellulart.wiki.git`) and inspect the Markdown files with a more powerful MD editor.
 
 # Installation
 See below how to install the BETA version of Cellulart.
@@ -17,7 +17,7 @@ See below how to install the BETA version of Cellulart.
 ### If you're new to stuff like this
 1. On your computer, navigate to the local directory where you want to store Cellulart
 2. Run the following command to copy Cellulart down to your machine:
-`git clone https://github.com/Kuixz/gartic-cellulart`
+`git clone https://github.com/Kuixz/gartic-cellulart.git`
 3. In the new folder, run `pnpm i` and `pnpm build`. This will create a `/dist` folder
 4. In your browser, navigate to <chrome://extensions>
 5. Turn on "Developer Mode" and select "Load Unpacked"
