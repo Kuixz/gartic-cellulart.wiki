@@ -7,6 +7,7 @@ The Timer module adds a digital timer that sits just underneath the analog clock
 ## Usage
 Press the Timer icon in the menu to enable or disable Timer.
 
+**On** <br>
 Timer will count up in modes of infinite (e.g. Masterpiece / HOST'S DECISION time setting) or unknown (e.g. Solo / DYNAMIC) duration. 
 
 It also currently doesn't account for the length of the moderation phase when moderation is turned on, so [let me know](../Contact) if this is an enhancement I should prioritise.
