@@ -1,5 +1,3 @@
-# Red
-
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.5 0A.02.02 90 00.5 1 .02.02 90 00.5 0M.5.1A.02.02 90 01.5.9.02.02 90 01.5.1M.5.18A.02.02 90 00.5.82.02.02 90 00.5.18" fill="#aaa" /></svg>
 
 Some functionalities just stray too far from the spirit of the game. Red oversees the tools that you may be judged and/or kicked from the lobby for using.
