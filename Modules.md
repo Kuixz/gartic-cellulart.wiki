@@ -106,7 +106,7 @@ Each frame of your GIF will look something like this:
 
 **! This tool is a cheat tool and is hidden by default. For more information, see [Red](../Red).**
 
-Geom is an autodrawer, plain and simple. Since Gartic only allows you to send 8 strokes per second, Geom approximates your target picture with simple geometric shapes, creating a nice aesthetic of discretization while staying under the rate limit.
+Geom is an autodrawer, plain and simple. Since Gartic only allows you to send 8 strokes per second, Geom [approximates your target picture with simple geometric shapes](https://www.geometrize.co.uk/), creating a nice aesthetic of discretization while staying under the rate limit.
 
 **Geom WILL lose some of the detail in your picture.** Try it out in singleplayer Masterpiece before you bring it to a real game.
 
