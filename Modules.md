@@ -12,7 +12,7 @@ Press the Timer icon in the menu to enable or disable Timer.
 **On** <br>
 Timer will count up in modes of infinite (e.g. Masterpiece / HOST'S DECISION time setting) or unknown (e.g. Solo / DYNAMIC) duration. 
 
-It also currently doesn't account for the length of the moderation phase when moderation is turned on, so [let me know](../Contact) if this is an enhancement I should prioritise.
+It also currently doesn't account for the length of the moderation phase when moderation is turned on, so let me know if this is an enhancement I should prioritise.
 
 <hr>
 
@@ -28,7 +28,7 @@ The Koss module automatically grabs the canvas you have to memorize in Knock-Off
 Press the Koss icon in the menu to enable or disable Koss.
 
 **On** <br>
-When Koss is activated, it will automatically add a [window-in-window](../Foundation/Inwindow.md) to the screen. The grabbed canvas will appear here.
+When Koss is activated, it will automatically add a [window-in-window](./Foundation.md) to the screen. The grabbed canvas will appear here.
 
 **RED** <br>
 When Koss is RED, the window-in-window will be removed. Instead, Koss will automatically add a low-opacity version of the drawing you're supposed to replicated directly under the canvas.
@@ -76,3 +76,26 @@ Turning off Refdrop removes all references from the screen.
 <hr>
 
 
+# Spotlight
+
+<svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.814.446.89.528.536.842.456.746a.02.02 90 01.358-.3M.248.202.274.178.318.212.28.248.248.202M.354.192.252.292.404.486.548.342.354.192M.5.1A.4.4 90 00.12.62L.31.42.372.486.168.72A.4.4 90 10.5.1M.5 0a.02.02 90 010 1 .02.02 90 010-1" fill="#aaa" /></svg>
+
+The Spotlight module compiles a GIF that summarizes everything you did in the round
+
+### Usage
+Press the Spotlight icon in the menu to enable or disable Spotlight. 
+**Spotlight cannot be enabled or disabled during the album viewing at the end of each game.**
+
+**On** <br>
+Spotlight searches for any of your drawings or prompts and saves them (alongside the drawing or prompt that prompted yours) to a GIF.
+
+At the end of the round, Spotlight adds a [window-in-window](./Foundation.md) to the screen containing its own icon. Pressing the icon will download your GIF.
+
+Each frame of your GIF will look something like this:
+
+![An example of a Spotlight frame](./.assets/spotlight-example.png)
+(...but higher quality, of course)
+
+**Your drawing or writing will always be on the right hand side**. Spotlight is built to save all your responses and highlight your performance - it shines the spotlight on **you**.
+
+<hr>
