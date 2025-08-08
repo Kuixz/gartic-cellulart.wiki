@@ -100,6 +100,47 @@ Each frame of your GIF will look something like this:
 
 <hr>
 
+# Geom
+
+<svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M 0.5 0 A 0.02 0.02 90 0 0 0.5 1 A 0.02 0.02 90 0 0 0.5 0 M 0.5 0.1 A 0.02 0.02 90 0 1 0.5 0.9 A 0.02 0.02 90 0 1 0.5 0.1 M 0.15 0.45 L 0.15 0.55 L 0.24 0.56 A 0.27 0.27 90 0 0 0.27 0.63 L 0.21 0.71 L 0.29 0.79 L 0.37 0.73 A 0.27 0.27 90 0 0 0.44 0.76 L 0.45 0.85 L 0.55 0.85 L 0.56 0.76 A 0.27 0.27 90 0 0 0.63 0.73 L 0.71 0.79 L 0.79 0.71 L 0.73 0.63 A 0.27 0.27 90 0 0 0.76 0.56 L 0.85 0.55 L 0.85 0.47 L 0.7 0.45 L 0.7 0.3 L 0.55 0.3 L 0.53 0.15 L 0.45 0.15 L 0.44 0.24 A 0.27 0.27 90 0 0 0.37 0.27 L 0.29 0.21 L 0.21 0.29 L 0.27 0.37 A 0.27 0.27 90 0 0 0.24 0.44 L 0.15 0.45 M 0.62 0.56 A 0.135 0.135 90 1 1 0.44 0.38 L 0.44 0.56 L 0.62 0.56" fill="#aaa" /></svg>
+
+**! This tool is a cheat tool and is hidden by default. For more information, see [Red](../Red).**
+
+Geom is an autodrawer, plain and simple. Since Gartic only allows you to send 8 strokes per second, Geom approximates your target picture with simple geometric shapes, creating a nice aesthetic of discretization while staying under the rate limit.
+
+**Geom WILL lose some of the detail in your picture.** Try it out in singleplayer Masterpiece before you bring it to a real game.
+
+### Usage
+Press the Geom icon in the menu to show or hide the Geom window.
+
+**On** <br>
+Once a picture has been given to Geom (by selection or by drag-drop), it will show:
+- The portion of the picture it's going to draw (top).
+- The number of shapes sent to the server (the green number on the left).
+- The number of shapes generated (the grey number on the right).
+
+The sending and generation of shapes can be paused individually. Sending is initially paused, and generation is initially unpaused.
+
+Clicking the gear on the right will open Geom's generation config. This lets you change:
+- The maximum number of shapes that can be queued for sending (default 1200).
+- The maxmimum number of shapes to generate overall (default 20000).
+
+Click on the picture currently being generated to cancel generation and return to the picture selection screen.
+
+**Off** <br>
+Turning Geom off will pause the **sending** of shapes only. Shapes will continue to be **generated** in the background until the stop order is given.
+
+**Tips** <br>
+Try to give Geom pictures that match the aspect ratio of the drawing area, i.e. roughly 2:1 (more precisely 30/17).
+
+For best results, give Geom pictures where the focus is on the gradient, not the fine details of the shape (e.g. auroras, sunsets).
+
+Usually, 400 shapes (50 seconds' worth of sending) will produce an acceptable result on any picture. You can even pre-generate shapes while sitting in the lobby waiting for a round to begin.
+
+![An example of running Geom for four minutes](./.assets/geom-example.png)
+
+<hr>
+
 # Scry
 
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.332.318l-.02.074-.066.008.064.026.014.066.022-.066.07-.014-.07-.02-.014-.074m.05-.106-.004.038-.034.016.038.006.018.034.002-.038.036-.018-.04-.004-.014-.034M.36.18A.02.02 90 01.64.68.02.02 90 01.36.18M.82.74.516.9A.4.4 90 00.82.74M.18.74a.4.4 90 00.304.16L.18.74M.498.098A.4.4 90 00.148.694l.122-.066a.32.32 90 00.46 0l.122.066A.4.4 90 00.5.1m0-.1a.02.02 90 010 1A.02.02 90 01.5 0" fill="#aaa" /></svg>
