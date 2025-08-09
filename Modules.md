@@ -2,6 +2,8 @@ Modules are listed from top to bottom. [Geom](#geom) and [Red](./Red) are hidden
 
 # Timer
 
+This module's icon is a clock.
+
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.5 0A.02.02 90 00.5 1 .02.02 90 00.5 0M.5.1A.4.4 90 01.5.9.02.02 90 01.5.1M.5.12A.02.02 90 00.5.88.02.02 90 00.5.12M.3.28A.02.02 90 01.7.72.02.02 90 01.3.28M.432.58.66.58C.69.58.69.58.69.55V.534C.69.504.69.504.66.504H.51V.34C.51.308.51.308.478.308H.464C.432.308.432.308.432.34V.58" fill="#aaa" /></svg>
 
 The Timer module adds a digital timer that sits just underneath the analog clock.
@@ -17,6 +19,8 @@ It also currently doesn't account for the length of the moderation phase when mo
 <hr>
 
 # Koss
+
+This module's icon is a camera.
 
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.5 0A.02.02 90 00.5 1 .02.02 90 00.5 0M.5.1A.4.4 90 01.832.28L.66.28C.62.28.62.28.6.24.58.2.58.2.54.2L.46.2C.42.2.42.2.4.24.38.28.38.28.34.28L.308.28C.308.244.308.244.272.244L.192.244A.4.4 90 01.5.1M.5.38A.02.02 90 01.5.7.02.02 90 01.5.38M.42.46A.02.02 90 00.58.62.02.02 90 00.42.46M.724.396A.02.02 90 01.724.352L.796.352A.02.02 90 01.796.396L.724.396M.768.8A.4.4 90 01.232.8L.768.8M.887.6.887.4A.4.4 90 01.887.6M.113.6A.4.4 90 01.113.4L.113.6M.18.28.166.28A.4.4 90 01.18.26L.18.28" fill="#aaa" /></svg>
 
@@ -38,6 +42,8 @@ When Koss is RED, the window-in-window will be removed. Instead, Koss will autom
 <hr>
 
 # Refdrop
+
+This module's icon is an upward-pointing arrow.
 
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.56.62c.038 0 .044-.006.044-.044v-.14h.068A.024.024 90 00.694.4L.516.188c-.008-.008-.024-.008-.032 0L.306.4a.024.024 90 00.022.036h.068v.14c0 .038.006.044.044.044m.34.165H.22a.4.4 90 00.56 0M.5.1A.4.4 90 00.184.746.035.035 90 01.22.712H.78a.035.035 90 01.036.034A.4.4 90 00.5.1m0-.1a.02.02 90 010 1A.02.02 90 01.5 0" fill="#aaa" /></svg>
 
@@ -78,6 +84,8 @@ Turning off Refdrop removes all references from the screen.
 
 # Spotlight
 
+This module's icon is a lamp.
+
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.814.446.89.528.536.842.456.746a.02.02 90 01.358-.3M.248.202.274.178.318.212.28.248.248.202M.354.192.252.292.404.486.548.342.354.192M.5.1A.4.4 90 00.12.62L.31.42.372.486.168.72A.4.4 90 10.5.1M.5 0a.02.02 90 010 1 .02.02 90 010-1" fill="#aaa" /></svg>
 
 The Spotlight module compiles a GIF that summarizes everything you responded to in the round.
@@ -102,6 +110,8 @@ Each frame of your GIF will look something like this:
 <hr>
 
 # Geom
+
+This module's icon is a gear and a square.
 
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M 0.5 0 A 0.02 0.02 90 0 0 0.5 1 A 0.02 0.02 90 0 0 0.5 0 M 0.5 0.1 A 0.02 0.02 90 0 1 0.5 0.9 A 0.02 0.02 90 0 1 0.5 0.1 M 0.15 0.45 L 0.15 0.55 L 0.24 0.56 A 0.27 0.27 90 0 0 0.27 0.63 L 0.21 0.71 L 0.29 0.79 L 0.37 0.73 A 0.27 0.27 90 0 0 0.44 0.76 L 0.45 0.85 L 0.55 0.85 L 0.56 0.76 A 0.27 0.27 90 0 0 0.63 0.73 L 0.71 0.79 L 0.79 0.71 L 0.73 0.63 A 0.27 0.27 90 0 0 0.76 0.56 L 0.85 0.55 L 0.85 0.47 L 0.7 0.45 L 0.7 0.3 L 0.55 0.3 L 0.53 0.15 L 0.45 0.15 L 0.44 0.24 A 0.27 0.27 90 0 0 0.37 0.27 L 0.29 0.21 L 0.21 0.29 L 0.27 0.37 A 0.27 0.27 90 0 0 0.24 0.44 L 0.15 0.45 M 0.62 0.56 A 0.135 0.135 90 1 1 0.44 0.38 L 0.44 0.56 L 0.62 0.56" fill="#aaa" /></svg>
 
@@ -143,6 +153,8 @@ Usually, 400 shapes (50 seconds' worth of sending) will produce an acceptable re
 <hr>
 
 # Scry
+
+This module's icon is a crystal ball.
 
 <svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.332.318l-.02.074-.066.008.064.026.014.066.022-.066.07-.014-.07-.02-.014-.074m.05-.106-.004.038-.034.016.038.006.018.034.002-.038.036-.018-.04-.004-.014-.034M.36.18A.02.02 90 01.64.68.02.02 90 01.36.18M.82.74.516.9A.4.4 90 00.82.74M.18.74a.4.4 90 00.304.16L.18.74M.498.098A.4.4 90 00.148.694l.122-.066a.32.32 90 00.46 0l.122.066A.4.4 90 00.5.1m0-.1a.02.02 90 010 1A.02.02 90 01.5 0" fill="#aaa" /></svg>
 
