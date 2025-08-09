@@ -94,6 +94,7 @@ At the end of the round, Spotlight adds a [window-in-window](./Foundation) to th
 Each frame of your GIF will look something like this:
 
 ![An example of a Spotlight frame](./.assets/spotlight-example.png)
+
 (...but higher quality, of course)
 
 **Your drawing or writing will always be on the right hand side**. Spotlight is built to save all your responses and highlight your performance - it shines the spotlight on **you**.
