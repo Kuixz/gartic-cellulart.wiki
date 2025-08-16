@@ -28,4 +28,29 @@
 
 Cellulart uses floating window-in-windows to organise some of its content.
 
-These windows can be moved around (by dragging the purple bit) or resized (by dragging the bottom right corner).
+These windows can be moved around (by dragging the purple bit), 
+and most of them can also be resized (by dragging the bottom right corner).
+
+# StrokeBuffers
+
+StrokeBuffers are a type of Inwindow 
+that manage the sending of extra strokes 
+(strokes not drawn by the user) 
+to the server. 
+A StrokeBuffer window must be manually closed when it is no longer needed.
+
+Each StrokeBuffer contains:
+- The final result it's trying to draw (top).
+- The number of shapes sent to the server (the green number on the left).
+- The number of shapes queued / generated (the grey number on the right).
+
+When a StrokeBuffer is initialized with a dynamic queue, 
+the sending and generation of shapes can be paused individually. 
+Sending is initially paused, and generation is initially unpaused.
+
+When a StrokeBuffer is initialized with a static queue, 
+the button that pauses the generation of shapes will be removed.
+
+You can close a StrokeBuffer window at any time. 
+But, it can't be recovered. 
+Closing a StrokeBuffer while its drawing is half-done is not a good idea.

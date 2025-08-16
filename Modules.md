@@ -122,24 +122,17 @@ Geom is an autodrawer, plain and simple. Since Gartic only allows you to send 8 
 **Geom WILL lose some of the detail in your picture.** Try it out in singleplayer Masterpiece before you bring it to a real game.
 
 ### Usage
-Press the Geom icon in the menu to show or hide the Geom window.
+Press the Geom icon in the menu to show or hide the Geom drop zone.
 
 **On** <br>
-Once a picture has been given to Geom (by selection or by drag-drop), it will show:
-- The portion of the picture it's going to draw (top).
-- The number of shapes sent to the server (the green number on the left).
-- The number of shapes generated (the grey number on the right).
+Once a picture has been given to Geom (by selection or by drag-drop), it will appear in a new [StrokeBuffer](./Foundation.md).
 
-The sending and generation of shapes can be paused individually. Sending is initially paused, and generation is initially unpaused.
+The sending and generation of shapes can be paused from the StrokeBuffer.
 
-Clicking the gear on the right will open Geom's generation config. This lets you change:
-- The maximum number of shapes that can be queued for sending (default 1200).
-- The maxmimum number of shapes to generate overall (default 20000).
-
-Click on the picture currently being generated to cancel generation and return to the picture selection screen.
+Geom will always take up the entire canvas with its drawing. Based on the aspect ratio of the image you give it, some portions of the image may not be drawn.
 
 **Off** <br>
-Turning Geom off will pause the **sending** of shapes only. Shapes will continue to be **generated** in the background until the stop order is given.
+Turning Geom off will only hide the drop zone. It will **not** pause the activity of its current StrokeBuffer (if active).
 
 **Tips** <br>
 Try to give Geom pictures that match the aspect ratio of the drawing area, i.e. roughly 2:1 (more precisely 30/17).
