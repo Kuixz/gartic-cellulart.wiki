@@ -1,3 +1,11 @@
+# Keybinds
+
+Tools are capable of registering custom keybinds.
+
+Currently, the only tool to do this is Refdrop (in [Red](./Red.md) mode), 
+which uses the arrow keys and shift + arrow keys 
+to slightly nudge the reference image.
+
 # Inwindows
 
 <div style="width: 190px; height: 146px; position:relative;">
