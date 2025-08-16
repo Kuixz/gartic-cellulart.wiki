@@ -121,6 +121,8 @@ Geom is an autodrawer, plain and simple. Since Gartic only allows you to send 8 
 
 **Geom WILL lose some of the detail in your picture.** Try it out in singleplayer Masterpiece before you bring it to a real game.
 
+**Do not draw while Geom is active.** You risk overshooting Gartic's rate limit and causing some strokes to be lost.
+
 ### Usage
 Press the Geom icon in the menu to show or hide the Geom drop zone.
 
