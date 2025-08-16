@@ -168,3 +168,50 @@ A user's avatar will have GREEN outline if they have pressed the DONE button, an
 Don't know what this information is good for, really. In the future, Scry might allow you the leader to kick slow players in the middle of the round.
 
 <hr>
+
+# Akasha
+
+This module's icon is a book with two arrows.
+
+<svg viewBox="0 0 1 1" xmlns="http://www.w3.org/2000/svg" style="width: 50px"><path d="M.5 0a.02.02 90 000 1A.02.02 90 00.5 0m0 .1a.4.4 90 010 .8A.02.02 90 01.5.1m.28.18A.24.24 90 00.5.28.24.24 90 00.22.28V.68a.24.24 90 01.28 0 .24.24 90 01.28 0V.28M.4.3v.18h.06l-.1.12-.1-.12h.06V.3h.08m.24 0 .1.12H.68v.18H.6V.42H.54l.1-.12m.16 0V.7H.52l-.02.02-.02-.02H.2V.3L.18.32V.72H.44l.02.02h.08l.02-.02H.82V.32l-.02-.02" fill="#aaa" /></svg>
+
+**! This tool is a cheat tool and is hidden by default. For more information, see [Red](../Red).**
+
+Akasha allows you to carbon-copy drawings, send (draw) them back out later, and export them to your computer to be uploaded and drawn back out even later.
+
+**Akasha will forget any drawings you have saved when you close or reload the tab.** Make sure you export (save) any drawings you wish to keep for another day.
+
+### Usage
+Press the Akasha icon in the menu to show or hide the Akasha menu and download buttons.
+
+**On** <br>
+When Akasha is enabled, save buttons will appear next to drawings in the Knock-off memory screen, and also in the end of round album viewing. 
+Drawings will be saved to the Akasha menu, where they can then be selected.
+
+The menu also contains four buttons:
+- Send (top left), which initializes a new [StrokeBuffer](./Foundation.md) to perfectly draw the selected drawing.
+- Save (bottom left), which saves the selected drawing to your computer.
+- Upload (bottom center), which allows you to upload saved drawings from your computer to the Akasha menu.
+- Delete (bottom right), which forgets the selected drawing.
+
+When an image is selected, 
+a label will appear telling you how much time Akasha needs to draw the image.
+Please **make sure you have enough time to draw your selected picture** before you begin the sending of strokes. (Timer can help you with that.)
+
+When image drawing is in progress,
+Akasha will automatically block you from drawing on the canvas.
+This is to prevent overflowing the rate limit and losing strokes.
+
+Please note that Akasha adds a **preview** of the image it's currently drawing to your canvas. 
+It does not actually finish drawing as soon as you begin sending strokes. 
+You will **not** get a finished drawing if you stop sending strokes immediately after beginning.
+
+**Off** <br>
+Turning Akasha off will hide its menu. It will not forget any drawings you have saved.
+
+**Tips** <br>
+When Cellulart is updated, Akasha might get an improved drawing exporting compression algorithm. This **reduces** the file size of any drawings you save.
+If you have very old drawings saved and Akasha appeamakes an appearance in the most recent update notes,
+it may be worth uploading and reexporting them to see if the file size decreases.
+
+<hr>
