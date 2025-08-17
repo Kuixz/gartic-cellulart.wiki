@@ -6,8 +6,21 @@ To read about the tools a.k.a. functionalities a.k.a. modules, see [Modules](./M
 
 To get the full experience of this wiki (complete with module icons and example HTML), grab a local copy of this wiki (`git clone https://github.com/Kuixz/gartic-cellulart.wiki.git`) and inspect the Markdown files with a more powerful MD editor.
 
+# Channels
+To install the RELEASE version (checked for stability and buglessness),
+visit Cellulart's extension page for either 
+[Chrome](https://chrome.google.com/webstore/detail/pjeenahidnpjaajbiidagnackjdhnlam)
+or
+[Firefox](https://addons.mozilla.org/addon/gartic-cellulart/).
+
+To install the BETA version (mostly stable, newer features that are still being worked on, some bugs), 
+installation instructions are further down on this page.
+
+To install the ALPHA version (nightly / very unstable), 
+follow the same instructions as above, but clone the `latest` branch instead of the `sandbox` branch.
+
 # Installation
-See below how to install the BETA version of Cellulart.
+These are instructions for installing the BETA channel of Cellulart.
 
 ### TL;DR (If you know what you're doing)
 1. Clone the repo
